@@ -1,3 +1,9 @@
+//EXEMPLAR DATA OUTPUT
+//394.52\r\n
+//395.18\r\n
+//396.04\r\n
+//It uses Serial.println(currentRPM, 2); to give the reading to 2dp and then adds a \r and \n (this is so that the Arduino knows that the number has been fully sent)
+
 // STIRRING CONSTANT SET UP
 // D10 connected to MOSFET Gate
 const int motorPin = 10;
